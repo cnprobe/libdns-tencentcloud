@@ -1,4 +1,4 @@
-module github.com/nezhahq/libdns-tencentcloud
+module github.com/cnprobe/libdns-tencentcloud
 
 go 1.20
 
